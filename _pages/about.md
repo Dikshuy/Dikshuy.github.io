@@ -15,6 +15,7 @@ My research focuses on the planning aspects of Laplacian Representations. Inspir
 
 ## News
 
+- **Dec 2026** — Paper accepted at ICLR 2027: *Learning Multiple Timescales for Goal-Conditioned Reinforcement Learning*
 - **July 2026** — Attended ICML in Seoul, South Korea.
 - **May 2026** — Started my PhD in Computing Science at UofA.
 - **May 2026** — Successfully defended my Master's thesis.
